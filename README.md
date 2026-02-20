@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Senior Full-Stack Engineer with 20+ years of experience designing, building, and maintaining scalable web applications.
+Specialized in Magento 2 architecture, PHP, Python, and Linux systems administration.
+Focused on performance, clean architecture, and long-term maintainability.
+
+Get in touch on [LinkedIn](https://www.linkedin.com/in/vagnozzi/)
